@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>AddSearch crawler test page</title><meta name="robots" content="index, follow"></head>
+<body>
+<header><p>Temporary test page for documentation checks. It will be removed.</p></header>
+<nav><ul><li><a href="target-c.html">Control link target</a></li></ul><p data-addsearch="include">Variant marker qxincludeinnav should appear in normal paragraph text for this crawler test.</p></nav>
+<main>
+<h1>Crawler test page</h1>
+<section><h2>plain paragraph (control)</h2>
+<p>Variant marker qxcontrol should appear in normal paragraph text for this crawler test.</p>
+</section>
+<section><h2>div with noindex attribute</h2>
+<div noindex><p>Variant marker qxnoindexattr should appear in normal paragraph text for this crawler test.</p></div>
+</section>
+<section><h2>div with data-noindex</h2>
+<div data-noindex="true"><p>Variant marker qxdatanoindex should appear in normal paragraph text for this crawler test.</p></div>
+</section>
+<section><h2>div with class noindex</h2>
+<div class="noindex"><p>Variant marker qxclassnoindex should appear in normal paragraph text for this crawler test.</p></div>
+</section>
+<section><h2>div with class robots-noindex</h2>
+<div class="robots-noindex"><p>Variant marker qxrobotsnoindex should appear in normal paragraph text for this crawler test.</p></div>
+</section>
+<section><h2>noindex element</h2>
+<noindex><p>Variant marker qxnoindextag should appear in normal paragraph text for this crawler test.</p></noindex>
+</section>
+<section><h2>noindex comments</h2>
+<!--noindex--><p>Variant marker qxnoindexcomment should appear in normal paragraph text for this crawler test.</p><!--/noindex-->
+</section>
+<section><h2>div with data-nosnippet</h2>
+<div data-nosnippet><p>Variant marker qxnosnippet should appear in normal paragraph text for this crawler test.</p></div>
+</section>
+<section><h2>div with data-addsearch=exclude</h2>
+<div data-addsearch="exclude"><p>Variant marker qxaddsearchexclude should appear in normal paragraph text for this crawler test.</p></div>
+</section>
+<p>Links for the nofollow test:
+<a href="target-a.html" rel="nofollow">Link with rel nofollow</a>,
+<a href="target-b.html" rel="nofollow noopener">Link with rel nofollow noopener</a>,
+<a href="target-c.html">Plain link</a>.</p>
+</main>
+<footer><p>Footer text here.</p></footer>
+</body></html>
