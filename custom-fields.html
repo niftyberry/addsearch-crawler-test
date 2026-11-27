@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Custom field meta tags test</title>
+<meta name="description" content="This is a test page"/>
+<meta name="addsearch-custom-field" content="city=London"/>
+<meta name="addsearch-custom-field" content="genre=rock;genre=pop"/>
+<meta name="addsearch-custom-field" content="genre=hiphop"/>
+<meta name="addsearch-custom-field" data-type="text" content="description=This is a rock/pop event taking place in London"/>
+<meta name="addsearch-custom-field" data-type="date" content="event_date=2019-11-19"/>
+<meta name="addsearch-custom-field" data-type="integer" content="price_cents=599"/>
+<meta name="addsearch-custom-field" data-type="double" content="average_review=4.3"/>
+<meta name="addsearch-custom-field" content="bad name!=x"/>
+<meta name="addsearch-custom-field" data-type="integer" content="not_a_number=abc"/>
+</head>
+<body>
+<main><h1>Custom field meta tags test</h1>
+<p>This page tests the addsearch-custom-field meta tags from the AddSearch documentation: several values for one name, semicolons, and each data type. It has enough text for the crawler to index it as a normal page with real content about events in London.</p>
+<p>Links: <a href="index.html">home</a>, <a href="canonical.html">canonical test</a>.</p></main>
+</body></html>
